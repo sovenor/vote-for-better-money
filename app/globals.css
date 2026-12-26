@@ -11,14 +11,14 @@
   --color-surface: #161616;
   --color-danger: #ef4444;
   --color-success: #22c55e;
-  --font-sans: var(--font-myriad);
+  --font-sans: "Source Sans 3", system-ui, -apple-system, sans-serif;
 }
 
 /* Base styles */
 body {
   background: var(--color-background);
   color: var(--color-foreground);
-  font-family: var(--font-sans), "myriad-pro", system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

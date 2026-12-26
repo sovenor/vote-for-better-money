@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+// Self-hosted brand font (SIL Open Font License), bundled at build time.
+import "@fontsource/source-sans-3/400.css";
+import "@fontsource/source-sans-3/500.css";
+import "@fontsource/source-sans-3/700.css";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -62,10 +66,6 @@ export default function RootLayout({
             gtag('config', '${GA_ID}');
           `}
         </Script>
-        {/* Typekit / Adobe Fonts (Myriad Pro) */}
-        <link rel="stylesheet" href="https://use.typekit.net/ghu2hdm.css" />
-        {/* Preconnect for performance */}
-        <link rel="preconnect" href="https://use.typekit.net" crossOrigin="anonymous" />
         {/* Favicons */}
         <link rel="icon" type="image/png" href="/img/favicons/favicon-96x96.png" sizes="96x96" />
         <link rel="icon" type="image/png" href="/img/favicons/favicon-32x32.png" sizes="32x32" />

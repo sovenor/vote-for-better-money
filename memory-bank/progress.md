@@ -11,7 +11,7 @@
 - **ScrollProgress** — Reading progress indicator
 - **Navigation** — Navbar, Footer, Breadcrumbs, ArticleNav all functional
 - **SEO** — Full metadata, JSON-LD schemas, sitemap, robots.txt, llms.txt
-- **Styling** — Dark theme, responsive design, Tailwind v4, Myriad Pro font
+- **Styling** — Dark theme, responsive design, Tailwind v4, Source Sans 3 font
 - **Redirects** — All legacy URLs properly redirected
 - **Security headers** — X-Frame-Options, X-Content-Type-Options, etc.
 - **404 page** — Custom not-found page

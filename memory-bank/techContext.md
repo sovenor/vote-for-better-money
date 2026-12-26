@@ -5,7 +5,7 @@
 - **React:** 19.2.4
 - **Language:** TypeScript 5
 - **Styling:** Tailwind CSS v4 with `@tailwindcss/postcss`
-- **Font:** Myriad Pro via Adobe Fonts / Typekit (`use.typekit.net/ghu2hdm.css`)
+- **Font:** Source Sans 3, self-hosted via `@fontsource/source-sans-3` (imported in `app/layout.tsx`)
 - **Analytics:** Google Analytics (`G-ZBZ0609EK2`)
 
 ## External APIs
